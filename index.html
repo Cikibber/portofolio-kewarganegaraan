@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Kewarganegaraan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        'neon-blue': '#00f3ff',
+                        'neon-red': '#ff2a2a',     /* Merah Bendera */
+                        'neon-white': '#f8fafc',   /* Putih Bersinar */
+                        'dark-bg': '#0a0a0a',      /* Hitam Pekat */
+                        'card-bg': '#171717',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #ff2a2a; }
+        
+        .glass-nav {
+            background: rgba(10, 10, 10, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 42, 42, 0.2);
+        }
+        .code-block {
+            background: #0d0d0d;
+            border: 1px solid #333;
+            border-left: 3px solid #ff2a2a;
+        }
+        .indo-gradient {
+            background: linear-gradient(90deg, #ff2a2a, #f8fafc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-dark-bg text-slate-300 font-sans antialiased selection:bg-neon-red selection:text-white">
+
+    <nav class="fixed w-full z-50 glass-nav top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <i class="fas fa-flag text-neon-red"></i>
+                    <span class="font-mono text-xl font-bold text-white">PKN<span class="text-neon-red"></span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="hover:text-neon-red px-3 py-2 rounded-md text-sm font-medium transition">Home</a>
+                        <a href="#manifesto" class="hover:text-neon-red px-3 py-2 rounded-md text-sm font-medium transition">Refleksi</a>
+                        <a href="#projects" class="hover:text-neon-red px-3 py-2 rounded-md text-sm font-medium transition">Project</a>
+                        <a href="#cv" class="hover:text-neon-red px-3 py-2 rounded-md text-sm font-medium transition">CV & Exp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex items-center justify-center pt-24 pb-12 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <div class="absolute right-0 top-0 w-96 h-96 bg-neon-red rounded-full blur-[120px]"></div>
+            <div class="absolute left-0 bottom-0 w-96 h-96 bg-white rounded-full blur-[120px]"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center relative z-10">
+            <div class="w-full md:w-1/2 text-left mb-12 md:mb-0">
+                <p class="font-mono text-neon-red mb-2"><i class="fas fa-terminal"></i> system_check: citizenship_status</p>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-4 leading-tight">
+                    Wesley <br>
+                    <span class="indo-gradient">Maximillian Lay</span>
+                </h1>
+                <p class="text-lg text-slate-400 mb-8 max-w-lg leading-relaxed">
+                    Mengintegrasikan wawasan kebangsaan dengan teknologi masa depan. Portofolio Mata Kuliah Kewarganegaraan.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#projects" class="bg-neon-red text-white font-bold py-3 px-6 rounded hover:bg-red-700 transition shadow-[0_0_15px_rgba(255,42,42,0.4)]">Lihat Project</a>
+                    <a href="#cv" class="border border-slate-600 hover:border-white hover:text-white py-3 px-6 rounded transition">Tentang Saya</a>
+                </div>
+            </div>
+            
+            <div class="w-full md:w-1/2 flex flex-col items-center justify-center relative pl-0 md:pl-10">
+                <div class="relative w-40 h-40 md:w-48 md:h-48 mb-6 group z-20">
+                    <div class="absolute inset-0 bg-gradient-to-br from-neon-red to-white rounded-full blur-xl opacity-40 animate-pulse"></div>
+                    <img src="IMG_4915.jpg" 
+                         alt="Profile Foto" 
+                         class="relative w-full h-full object-cover rounded-full border-4 border-dark-bg ring-2 ring-neon-red shadow-2xl">
+                </div>
+                <div class="w-full max-w-md z-10">
+                    <div class="code-block p-5 shadow-2xl rounded-r-lg transform hover:-translate-y-1 transition duration-500">
+                        <div class="flex justify-between items-center mb-4 border-b border-slate-800 pb-2">
+                            <span class="text-xs text-slate-500 font-mono">pancasila_config.json</span>
+                            <div class="flex gap-1">
+                                <div class="w-2 h-2 rounded-full bg-slate-600"></div>
+                                <div class="w-2 h-2 rounded-full bg-slate-600"></div>
+                            </div>
+                        </div>
+                        <div class="font-mono text-sm leading-relaxed text-slate-300">
+                            <p>"Name": <span class="text-neon-red">"Wesley Maximillian Lay"</span>,</p>
+                            <p>"nationality": <span class="text-neon-red">"WNI"</span>,</p>
+                            <p>"NIM": <span class="text-white">"2410101001"</span>,</p>
+                            <p>"ideology": <span class="text-white">"Pancasila"</span>,</p>
+                            <p>"role": <span class="text-neon-blue">"Agent of Change"</span>,</p>
+                            <p>"goal": <span class="text-yellow-500">"Indonesia Emas 2045"</span>,</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="manifesto" class="py-24 bg-dark-bg relative">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="h-1 w-12 bg-neon-red"></div>
+                <h2 class="text-3xl font-bold text-white uppercase tracking-wider">Refleksi Akhir</h2>
+            </div>
+            <div class="relative bg-card-bg border border-slate-800 rounded-2xl p-8 md:p-12 overflow-hidden group hover:border-neon-red transition duration-500">
+                <div class="absolute top-0 right-0 p-8 opacity-5">
+                    <i class="fas fa-quote-right text-9xl text-white"></i>
+                </div>
+                <div class="relative z-10 flex flex-col md:flex-row gap-8">
+                    <div class="md:w-1/3 border-r border-slate-800 pr-0 md:pr-8">
+                        <h3 class="text-2xl font-bold text-white mb-2">Manifesto Mahasiswa</h3>
+                        <p class="text-neon-red font-mono text-sm mb-6">LOG: SEMESTER_3_2025</p>
+                        <div class="bg-slate-900 p-4 rounded border-l-2 border-white">
+                            <p class="text-slate-400 text-sm italic">"Nasionalisme bukan lagi soal angkat senjata, tapi soal bagaimana kita menggunakan baris kode untuk kedaulatan bangsa."</p>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 text-slate-300 space-y-4 leading-relaxed text-justify">
+                        <p>Selama satu semester mempelajari Kewarganegaraan, pandangan saya tentang peran "Warga Negara" berubah total. Awalnya saya berpikir ini hanya sekadar formalitas administratif. Namun, saya menyadari bahwa di era digital, kedaulatan negara sedang diuji melalui arus informasi dan teknologi.</p>
+                        <p>Sebagai mahasiswa Informatika, saya merasa memiliki tanggung jawab baru: <strong>Menjaga Kedaulatan Digital</strong>. Pancasila tidak hanya relevan di dunia nyata, tapi juga harus menjadi algoritma dasar dalam bagaimana kita berinteraksi di dunia maya. Sila ketiga, Persatuan Indonesia, adalah tantangan terbesar kita di tengah polarisasi algoritma media sosial.</p>
+                        <p>Kesimpulannya, menjadi warga negara yang baik hari ini berarti menjadi pengguna teknologi yang etis, kritis, dan solutif bagi masalah bangsa.</p>
+                        <div class="pt-4 mt-4 flex items-center gap-2">
+                            <i class="fas fa-check-circle text-neon-red"></i>
+                            <span class="text-xs font-mono text-slate-500">STATUS: VERIFIED CITIZEN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-black/30">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-white mb-2 flex items-center gap-3">
+                <i class="fas fa-folder-open text-neon-red"></i> Showcase Projects
+            </h2>
+            <p class="text-slate-400 mb-10">Implementasi nilai kebangsaan dalam bentuk karya nyata.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-container">
+                </div>
+        </div>
+    </section>
+    <section id="organization" class="py-20 bg-black/30">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-white mb-10 text-center flex items-center justify-center gap-3">
+                <i class="fas fa-users text-neon-red"></i> Organisasi & Aktivitas
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-card-bg p-6 rounded-xl border border-slate-800 hover:border-neon-red transition group">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="bg-slate-900 p-3 rounded-lg text-neon-red group-hover:text-white transition">
+                            <i class="fas fa-sitemap text-2xl"></i>
+                        </div>
+                        <span class="text-xs font-mono text-slate-500 border border-slate-700 px-2 py-1 rounded">2024 - Sekarang</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-1">HIMTIKA (Himpunan Mahasiswa Informatika)</h3>
+                    <p class="text-neon-red text-sm mb-3">Bendahara</p>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Bertanggung jawab mengelola keuangan himpunan, mengurus dana untuk event-event besar
+                    </p>
+                </div>
+
+                <div class="bg-card-bg p-6 rounded-xl border border-slate-800 hover:border-neon-red transition group">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="bg-slate-900 p-3 rounded-lg text-neon-blue group-hover:text-white transition">
+                            <i class="fas fa-handshake text-2xl"></i>
+                        </div>
+                        <span class="text-xs font-mono text-slate-500 border border-slate-700 px-2 py-1 rounded">2025</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-1">Bytes,Bites, and Business</h3>
+                    <p class="text-neon-blue text-sm mb-3">Speaker Seminar</p>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Berbagi pengalaman dan strategi praktis dalam membangun bisnis sambil menjalani perkuliahan, meliputi manajemen waktu, validasi ide, dan pengelolaan bisnis mahasiswa secara berkelanjutan.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cv" class="py-20 bg-dark-bg">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-white mb-10 text-center flex items-center justify-center gap-3">
+                <i class="fas fa-briefcase text-neon-red"></i> Riwayat Pengalaman
+            </h2>
+            
+            <div class="relative border-l border-slate-700 ml-4 md:ml-0 space-y-12">
+                
+                <div class="relative pl-8 md:pl-12 group">
+                    <div class="absolute -left-[9px] top-0 w-5 h-5 rounded-full bg-neon-red border-4 border-dark-bg group-hover:scale-125 transition"></div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-neon-red transition">Barista</h3>
+                    <span class="text-sm font-mono text-neon-red mb-2 block">2024 - 2025</span>
+                    <p class="text-slate-400">
+                        Mengasah soft skill dalam manajemen waktu, komunikasi pelanggan, dan bekerja di bawah tekanan. 
+                        Membuktikan kemampuan multitasking yang krusial bagi seorang developer.
+                    </p>
+                </div>
+
+                <div class="relative pl-8 md:pl-12 group">
+                    <div class="absolute -left-[9px] top-0 w-5 h-5 rounded-full bg-slate-500 border-4 border-dark-bg group-hover:bg-white transition"></div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-white transition">Pengusaha Kantin</h3>
+                    <span class="text-sm font-mono text-slate-400 mb-2 block">2022 - 2024</span>
+                    <p class="text-slate-400">
+                        Mengelola operasional bisnis kecil secara mandiri. Belajar tentang manajemen keuangan, 
+                        inventaris, dan problem-solving nyata di lapangan.
+                    </p>
+                </div>
+
+            </div>
+            
+            <div class="mt-16 p-6 border border-slate-800 rounded-lg bg-card-bg text-center hover:border-neon-red transition duration-500">
+                <h3 class="text-xl font-bold text-white mb-4">Tech Stack & Tools</h3>
+                <div class="flex flex-wrap justify-center gap-4 text-3xl text-slate-400">
+                    <i class="fab fa-html5 hover:text-orange-500 transition"></i>
+                    <i class="fab fa-css3-alt hover:text-blue-500 transition"></i>
+                    <i class="fab fa-js hover:text-yellow-400 transition"></i>
+                    <i class="fab fa-figma hover:text-pink-500 transition"></i>
+                    <i class="fab fa-github hover:text-white transition"></i>
+                    <i class="fas fa-microchip hover:text-neon-red transition"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-neon-red/5 blur-[150px]"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Siap Berkolaborasi?</h2>
+            <p class="text-slate-400 mb-8 max-w-xl mx-auto">
+                Saya selalu terbuka untuk diskusi mengenai teknologi, proyek kebangsaan, atau sekadar ngopi santai.
+            </p>
+            
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="wesleymaximillianlay@gmail.com" class="bg-white text-dark-bg font-bold py-3 px-8 rounded hover:bg-slate-200 transition flex items-center justify-center gap-2">
+                    <i class="fas fa-envelope"></i> Kirim Email
+                </a>
+               
+                <a href="https://instagram.com/wesley.m.lay" target="_blank" class="border border-slate-600 text-white py-3 px-8 rounded hover:border-pink-500 hover:text-pink-500 transition flex items-center justify-center gap-2">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+    
+
+    <footer class="py-8 border-t border-slate-800 text-center bg-dark-bg">
+        <p class="text-slate-500 text-sm font-mono">
+            &copy; 2025 <span class="text-neon-red">Wesley Maximillian Lay</span> 2410101001
+        </p>
+    </footer>
+
+    <script>
+        // ==========================================
+        // DATA PROJECTS KHUSUS KEWARGANEGARAAN
+        // ==========================================
+        const projectData = [
+            {
+                title: "Penelitian Project Kewarganegaraan", 
+                category: "Research Project",
+                description: "Proyek penelitian komprehensif mencakup proposal, wawancara podcast, visualisasi data, dan laporan akhir.",
+                tech: ["Google Docs", "Podcast", "Canva", "Analisis"],
+                // PASTIKAN FILE podcast.jpg ADA DI FOLDER YANG SAMA
+                image: "podcast.jpg",
+                buttons: [
+                    { name: "Proposal", url: "https://docs.google.com/document/d/1zgXwNzJ-5Okl8QeR6MLQDRcDzD9343f0YwikAwyn_T8/edit?usp=sharing", icon: "fa-file-lines", color: "text-blue-400" },
+                    { name: "Podcast", url: "https://drive.google.com/file/d/1d7WBjqUjWI4mjhjwpkU8jKawB5tlRYUg/view?usp=drivesdk", icon: "fa-play-circle", color: "text-red-500" },
+                    { name: "Infografis", url: "https://www.canva.com/design/DAG5PyDARYg/7dYY3STA_5cE-JlqXLWLvw/edit?utm_content=DAG5PyDARYg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton", icon: "fa-image", color: "text-purple-400" },
+                    { name: "Laporan", url: "https://docs.google.com/document/d/17ploW9dnQC6l7gHp_YJ8dff03DBQRSof_5FGRAzDeiQ/edit?usp=sharing", icon: "fa-file-circle-check", color: "text-green-400" }
+                ]
+            },
+            {
+                title: "Smart Security Alarm",
+                category: "IoT",
+                description: "Smart Security Alarm yang dapat digunakan orang awam",
+                tech: ["ESP32", "Arduino"],
+                // PASTIKAN FILE iot.jpg ADA DI FOLDER YANG SAMA
+                image: "iot.jpg", 
+                buttons: [
+                    { name: "Demo", url: "https://youtu.be/xNAOTWpfpvw", icon: "fa-play-circle", color: "text-neon-blue" },
+                    { name: "Code", url: "https://github.com/Cikibber/smartalarm-code.git", icon: "fa-github", color: "text-white" }
+                ]
+            },
+            {
+                title: "The Springs Club",
+                category: "Design",
+                description: "Desain Figma Ul high-fidelity untuk website registrasi member dan pemesanan fasilitas The Springs Club",
+                tech: ["Figma", "Whimsical"],
+                // PASTIKAN FILE tsc.jpg ADA DI FOLDER YANG SAMA
+                image: "tsc.jpg",
+                buttons: [
+                    { name: "Figma", url: "https://www.figma.com/design/Rj8tyRFFRq4uP1bNKrGUU6/IMK?node-id=1-2&t=781eOZZT6I4zBuPC-1", icon: "fa-figma", color: "text-pink-500" }
+                ]
+            }
+        ];
+
+        // RENDER PROJECTS
+        const projectContainer = document.getElementById('projects-container');
+        projectData.forEach(project => {
+            // Logic Tombol
+            let actionButtons = '';
+            if (project.buttons) {
+                actionButtons = project.buttons.map(btn => `
+                    <a href="${btn.url}" target="_blank" class="${btn.color} hover:text-white text-xl tooltip-container relative group/btn" title="${btn.name}">
+                        <i class="fas ${btn.icon}"></i>
+                        <span class="absolute -top-8 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-xs py-1 px-2 rounded opacity-0 group-hover/btn:opacity-100 transition whitespace-nowrap border border-slate-600 pointer-events-none z-10">
+                            ${btn.name}
+                        </span>
+                    </a>
+                `).join('');
+            }
+
+            const techBadges = project.tech.map(t => `<span class="text-xs bg-slate-900 text-slate-300 px-2 py-1 rounded border border-slate-700 hover:border-neon-red transition">${t}</span>`).join('');
+
+            // Image Logic
+            let thumbnailHTML;
+            // Cek apakah image adalah URL external (http) atau file lokal
+            if(project.image) {
+                thumbnailHTML = `<img src="${project.image}" alt="${project.title}" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">`;
+            } else {
+                thumbnailHTML = `<i class="fas fa-flag text-6xl text-slate-600 group-hover:text-neon-red transition duration-500"></i>`;
+            }
+
+            const html = `
+                <div class="bg-card-bg rounded-xl overflow-hidden shadow-lg border border-slate-800 hover:border-neon-red hover:-translate-y-2 transition duration-300 flex flex-col group">
+                    <div class="h-48 bg-slate-900 flex items-center justify-center relative overflow-hidden">
+                        ${thumbnailHTML}
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+                        <div class="absolute bottom-4 left-4">
+                             <span class="text-xs font-bold text-white bg-neon-red px-2 py-1 rounded uppercase tracking-wide">${project.category}</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-white leading-tight">${project.title}</h3>
+                            <div class="flex gap-3 pl-2">
+                                ${actionButtons}
+                            </div>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-4 flex-1 border-l-2 border-slate-700 pl-3">${project.description}</p>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-800">
+                            ${techBadges}
+                        </div>
+                    </div>
+                </div>
+            `;
+            projectContainer.innerHTML += html;
+        });
+    </script>
+</body>
+</html>
